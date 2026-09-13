@@ -1,21 +1,24 @@
-# VISUALIZER.3D-PointCloud
+# 3D Point Cloud Visualizer (`VISUALIZER.3D-PointCloud`)
 
-> 📊 **Visualizer 3D Pointcloud** — N-Dimensional Data Visualizers module for the  ecosystem.
-
----
-
-## 🧩 Architectural Role
-* **Family**: 
-* **Category**: 
-* **Pipeline Stage**: 
+> **Type**: `visualizer` Softapp Launcher Manifest Entry  
+> **Target App Route**: `APK:Softapps/Scanalyzer.Like.audio/Web_Front/dist/index.html?solo=1#/cloud`
 
 ---
 
-## ⚙️ Repository Overview
-This repository is a modular, standalone component of the  Softapps suite. It operates as an independent Git repository integrated as a submodule under .
+## 📌 Architectural Purpose & Role
+
+This directory serves as a **Softapp Launcher & Manifest Declaration** for the APK.audio WebPortal launcher.
+
+### Why this directory contains no standalone executable source code:
+- **UI & Frontend Implementation**: Built directly within the consolidated Single-Page Application (SPA) frontend in [`Scanalyzer.Like.audio`](../Scanalyzer.Like.audio/Web_Front) and loaded via deep-link routes (e.g. `APK:Softapps/Scanalyzer.Like.audio/Web_Front/dist/index.html?solo=1#/cloud`).
+- **Backend / DSP Engine**: Feature extraction and data processing are handled by high-performance Rust WASM engines in `oaRustCore` or centralized Python MQTT storage services.
+- **Manifest Definition**: This folder registers `3D Point Cloud Visualizer` on the WebPortal launch grid via `display.json`.
 
 ---
 
-## 🚀 Usage & Integration
-* **Web Portal Entry**:  / 
-* **Remote Repository**: 
+## ⚙️ Manifest Metadata
+
+- **Description**: EXECUTION: DEVICE UNDER TEST — Interactive 3D spatial point cloud. Every scanned sample placed in 3D space by measured acoustic features.
+- **Arrays In**: `['spatial_3d_coords', 'group_color_palette']`
+- **Data Out**: `['selected_point', 'orbit_camera_state']`
+- **Data Channels**: `['APK.audio/Gui/Display/Scanalyzer_3D', 'apkos/scanalyzer/handoff']`
