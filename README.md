@@ -1,7 +1,7 @@
 # 3D Point Cloud Visualizer (`VISUALIZER.3D-PointCloud`)
 
 > **Type**: manifest-only softapp folder — a `display.json` and this README, no source
-> **Opens**: `APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud`
+> **Opens**: the OS window `Scanalyzer 3D` (`route` `#/scanalyzer-3d`), which frames `APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud`
 > **Screen**: the **3D** tab (`#/cloud`) of [`SCANALYZER.Like.audio`](../../SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front)
 
 ---
@@ -29,10 +29,10 @@ instead of switching tabs.
   `PODS/POD.THIN/WEB.OsApi/SRC/server.py` walk the repo into
   `OS/system/project-apps.json`. They read `name`, `icon`, `description`,
   `stage`, `role`, `feeds`, `subGroup` and `group`, and look for `entry`/`tech`.
-  This manifest has no `entry` and the folder has no `index.html` or other
-  entry marker, so it is listed as a `folder` app at pipeline stage
-  `10` and opens as the folder itself. `app` and `kind` are
-  inert there (the comment above `APP_MANIFEST` in `server.py` says so).
+  The folder has no entry marker; its manifest is a pointer, `route` `#/scanalyzer-3d`
+  (PLAN-3415.01), so it is listed at pipeline stage `10` and
+  `OS.launchApp` (`PODS/POD.THIN/OS/Window Manager/launch-app/launch-app.js`)
+  opens the OS window `PODS/POD.THIN/OS/Scanalyzer 3D/` instead of the folder.
 - **The OS desktop.** The window the APK.audio OS shell opens is not this folder's: it is `PODS/POD.THIN/OS/Scanalyzer 3D/display.json` (id `Scanalyzer_3D`, `kind: "web"`), which frames the same URL. `list_displays()` in `WEB.OsApi/SRC/server.py` walks the OS tree only, so that file — not this one — puts the window on the desktop and gives it its `topic`.
 
 ---

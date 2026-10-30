@@ -7,7 +7,7 @@
   "stage": "10",
   "kind": "visualizer",
   "class": "execution",
-  "app": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud",
+  "route": "#/scanalyzer-3d",
   "description": "EXECUTION: DEVICE UNDER TEST \u2014 Interactive 3D spatial point cloud. Every scanned sample placed in 3D space by measured acoustic features.",
   "topic": "APK.audio/Gui/Display/Scanalyzer_3D",
   "autostart": false
