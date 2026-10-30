@@ -12,4 +12,4 @@ Is `VISUALIZER.3D-PointCloud` deployed? Written by `.apk.scripts/smoke.py` from 
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/VISUALIZER/VISUALIZER.3D-PointCloud`
 
-<!-- smoke:sig b97d9ba2432b since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 4dae89acf6b4 since 2026-10-30 12:51 EDT -->
