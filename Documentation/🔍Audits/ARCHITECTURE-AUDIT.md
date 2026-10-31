@@ -10,7 +10,7 @@ A launcher place only: this README and its wiki, no manifest and no code. The ti
 | Talks to | How (topic / endpoint / file / import) | Relationship |
 |---|---|---|
 | OS display `Scanalyzer_3D` | names this folder in its `launcher` key; `launcher_mirrors()` in WEB.OsApi turns it into this folder's manifest | Customer (the OS display is the single source) |
-| SCANALYZER.Like.audio | the screen itself; `08_VISUALIZERS/VISUALIZER.3D-PointCloud` symlinks here | Supplier of the screen; reverse symlink |
+| SCANALYZER.Like.audio | the screen itself; its `SUITE/suite.json` lists this folder by portal path (the old `08_VISUALIZERS` symlink is gone, `1dc4f43`) | Supplier of the screen |
 | MQTT bus | none | — |
 
 ## Scorecard
@@ -25,4 +25,4 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Meets the standard.** One source (the OS display), a generated tile, and a README that points at it. VISUALIZER.5D-MultiVector followed this pattern on 2026-10-30.
-2. **Note, not a defect here:** `SCANALYZER.Like.audio/08_VISUALIZERS/` symlinks to this folder; that coupling belongs to the Scanalyzer's audit.
+2. **Note:** the Scanalyzer's `08_VISUALIZERS/` symlink to this folder was replaced by a `SUITE/suite.json` entry (`1dc4f43`); no file reference remains.
