@@ -1,34 +1,10 @@
-# VISUALIZER.3D-PointCloud architecture
+# Architecture — VISUALIZER.3D-PointCloud
 
-## Using it
-
-Open the Scanalyzer "3D Point Cloud Visualizer" screen from the OS desktop window **Scanalyzer 3D**, or browse to
-
-```
-APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud
-```
-
-on a host serving the built Scanalyzer. Without `?solo=1` the full app opens on the same tab, with
-its own header and tab strip.
-
-## Files
-
-| File | Role |
+| Piece | Where |
 |---|---|
-| `display.json` | The manifest: `id` `Scanalyzer_3D`, `group` Scanalyzer, `subGroup` 2 · Views, `stage` 10, `kind` `visualizer`, `route` `#/scanalyzer-3d` (the OS window it points at), `topic` `APK.audio/Gui/Display/Scanalyzer_3D` |
-| `README.md` | Front door |
+| The window | `PODS/POD.THIN/OS/Scanalyzer 3D/display.json` — id `Scanalyzer_3D`, topic `APK.audio/Gui/Display/Scanalyzer_3D` |
+| What it opens | the page `APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud` |
+| This folder's tile | generated: that display's `"launcher": "APK:Softapps/VISUALIZER/VISUALIZER.3D-PointCloud"`, read by `launcher_mirrors()` and used by `walk_project()` as the manifest of a folder with no `display.json` of its own (`PODS/POD.THIN/WEB.OsApi/SRC/server.py`) |
+| Snapshot | `PODS/POD.THIN/OS/system/project-apps.json`, written by `PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py` |
 
-The Scanalyzer's hub folder `SCANALYZER.Like.audio/08_VISUALIZERS/` links back to this folder with a
-symlink.
-
-## How the screen is reached
-
-```
-OS desktop window "Scanalyzer 3D"
-  └─ iframe APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html
-        ?solo=1        → soloWindow.ts: hide header/tabs, hand-offs go to the shell
-        #/cloud         → App.tsx tabFromHash() → CloudTab/CloudTab.tsx
-Launcher (project-apps.json) → this folder, a pointer (`route` `#/scanalyzer-3d`) → OS.launchApp opens the window above
-```
-
-The screen's code, data and tests live in `PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front`; see that repository's own wiki.
+The match is on the portal path as a suffix of the walked path, so the same `launcher` finds this folder in a checkout (`PODS/POD.THIN/Softapps/VISUALIZER/VISUALIZER.3D-PointCloud`) and in the image (`Softapps/VISUALIZER/VISUALIZER.3D-PointCloud`).
