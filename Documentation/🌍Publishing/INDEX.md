@@ -7,5 +7,5 @@ How it is built, shipped, and where it lands — its delivery.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [DELIVERY.md](DELIVERY.md) | VISUALIZER.3D-PointCloud delivery |
+| [DELIVERY.md](DELIVERY.md) | Delivery — VISUALIZER.3D-PointCloud |
 <!-- /wiki:index -->
