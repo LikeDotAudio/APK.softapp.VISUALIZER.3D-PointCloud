@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — VISUALIZER.3D-PointCloud |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.VISUALIZER.3D-PointCloud — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — VISUALIZER.3D-PointCloud |
 <!-- /wiki:index -->
