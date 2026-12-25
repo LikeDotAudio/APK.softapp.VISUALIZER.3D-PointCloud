@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [PRINCIPLES.md](PRINCIPLES.md) | Principles — VISUALIZER.3D-PointCloud |
+| [CHARACTER.md](CHARACTER.md) | VISUALIZER.3D-PointCloud character |
+| [PRINCIPLES.md](PRINCIPLES.md) | Principles, VISUALIZER.3D-PointCloud |
 <!-- /wiki:index -->
